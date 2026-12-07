@@ -37,10 +37,66 @@
   padding: 10px; /* Отступ вокруг текста */
   border-bottom: 2px solid #ccc; /* Серая рамка */
 		}
+        .site-banner {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 12px 16px;
+            margin-bottom: 20px;
+            background-color: #f8f9fa;
+            border-top: 4px solid #3366cc;
+            border-bottom: 2px solid #a2a9b1;
+}
+        .banner-lines {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+}
+
+        .line-thick {
+            height: 3px;
+            width: 100%;
+            background-color: #3366cc;
+}
+
+        .line-thin {
+            height: 1px;
+            width: 75%;
+            background-color: #a2a9b1;
+}
+        .banner-icon {
+            width: 48px;
+            height: 48px;
+            flex-shrink: 0;
+            object-fit: contain;
+            border-radius: 6px;
+}
+
+        .banner-content {
+            flex: 1;
+            min-width: 0;
+}
+
+        .banner-title {
+            font-size: clamp(18px, 4vw, 24px);
+            font-weight: bold;
+            color: #202122;
+            margin: 0 0 6px 0;
+}
 
     </style>
 </head>
 <body>
+    <header class="site-banner">
+    <img src="icon.png" alt="Иконка" class="banner-icon">
+    <div class="banner-content">
+        <div class="banner-title">Коляпедия — архив видов</div>
+        <div class="banner-lines">
+            <div class="line-thick"></div>
+            <div class="line-thin"></div>
+        </div>
+    </div>
+</header>
 	<div class="section-color">
 	<h1>	Кто такой Коля - Обзор</h1>
 
