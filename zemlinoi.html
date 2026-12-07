@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Коля — Коляпедия</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+        }
+        h1, h2 {
+            color: #333;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section-header {
+            background-color: #f0f0f0;
+            padding: 10px;
+            border-bottom: 1px solid #ccc;
+        }
+        .section-content {
+            padding: 10px;
+        }
+        .example {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        .section-color {
+            background-color: #e6ffe6; 
+        }
+        .colored-block {
+  background-color: #f0f0f0; /* Светло-серый фон */
+  color: #333; /* Темно-серый текст */
+  padding: 10px; /* Отступ вокруг текста */
+  border-bottom: 2px solid #ccc; /* Серая рамка */
+		}
+        .site-banner {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 12px 16px;
+            margin-bottom: 20px;
+            background-color: #f8f9fa;
+            border-top: 4px solid #3366cc;
+            border-bottom: 2px solid #a2a9b1;
+}
+        .banner-lines {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+}
+
+        .line-thick {
+            height: 3px;
+            width: 100%;
+            background-color: #3366cc;
+}
+
+        .line-thin {
+            height: 1px;
+            width: 75%;
+            background-color: #a2a9b1;
+}
+        .banner-icon {
+            width: 48px;
+            height: 48px;
+            flex-shrink: 0;
+            object-fit: contain;
+            border-radius: 6px;
+}
+
+        .banner-content {
+            flex: 1;
+            min-width: 0;
+}
+
+        .banner-title {
+            font-size: clamp(18px, 4vw, 24px);
+            font-weight: bold;
+            color: #202122;
+            margin: 0 0 6px 0;
+}
+        .banner-home-link {
+            display: flex;
+            flex-shrink: 0;
+            transition: transform 0.15s ease, opacity 0.15s ease;
+}
+        .banner-home-link:hover {
+            transform: scale(1.06);
+            opacity: 0.9;
+}
+        .article-photo {
+            margin: 16px 0;
+            padding: 8px;
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            max-width: 100%;
+}
+        .article-photo img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+}
+        .article-photo figcaption {
+            margin-top: 6px;
+            font-size: 13px;
+            color: #54595d;
+}
+    </style>
+</head>
+<body>
+<header class="site-banner">
+        <a href="index.html" class="banner-home-link" title="На главную">
+            <img src="icon.png" alt="Иконка" class="banner-icon">
+        </a>
+        <div class="banner-content">
+            <div class="banner-title">Коляпедия — архив видов</div>
+            <div class="banner-lines">
+                <div class="line-thick"></div>
+                <div class="line-thin"></div>
+            </div>
+        </div>
+    </header>
+
+    <p><a href="index.html">← На главную</a></p>
+
+    <div class="section-color">
+        <section class="section">
+            <h1>Кто такой Земляной волк - Обзор</h1>
+            <h2>Введение</h2>
+        </section>
+    </div>
+    <br><br>
+    <section class="colored-block">
+        <h2>Земляной волк (Proteles cristata) — млекопитающее из семейства гиеновых, обитающее в засушливых и открытых районах Восточной и Южной Африки. Несмотря на название и внешнее сходство с небольшим полосатым хищником, он не охотится на крупных животных и не питается падалью.<h2>
+        <figure class="article-photo">
+            <img src="volk.png" alt="Земляной волк">
+            <figcaption>Земляной волк — ночной житель саванн и кустарников</figcaption>
+        </figure>
+    </section>
+    <br><br>
+    <section class="colored-block">
+        <h2>Внешность и особенности<h2>
+    </section>
+    <br><br>
+    <section class="colored-block">
+        <h2>По размеру земляной волк напоминает крупную лису: длина тела обычно составляет около 55–80 см, а вес — до 10–14 кг. У него длинные уши, полосатая шерсть и заметный гребень на спине, который поднимается дыбом при испуге или защите, делая зверя визуально крупнее.<h2>
+        <br><br>
+        <h2>В отличие от типичных хищников, у него слабые челюсти и редуцированные коренные зубы — они не рассчитаны на разрывание плоти или дробление костей, а приспособлены для слизывания мелкой добычи.<h2>
+    </section>
+    <section class="colored-block">
+        <h2>Питание и образ жизни<h2>
+        <br><br>
+    </section>
+    <section class="colored-block">
+        <h2>Основу рациона земляного волка составляют термиты — прежде всего виды рода Trinervitermes, которые активны ночью и выходят на поверхность. За одну ночь зверь способен съесть десятки или даже сотни тысяч насекомых слизывая их широким липким языком.<h2>
+        <br>
+    </section>
+    <section class="colored-block">
+        <h2>Днём земляной волк прячется в норах часто занимает заброшенные норы трубкозубов, дикобразов или роет собственные. Обычно это ночной и скрытный зверь, который держится поодиночке или небольшими семейными группами и редко попадается на глаза<h2>
+        <br><br>
+    </section>
+    <section class="colored-block">
+        <h2>Интересные факты<h2>
+        <br>
+        <h2>1.Почти не трогает муравейники: в отличие от некоторых других насекомоядных, предпочитает именно термитов и возвращается к проверенным кормовым участкам.<h2>       
+
+        <h2>2.Защита вместо драки: при встрече с угрозой поднимает гриву на спине, шипит или рычит и может распылять пахучий секрет из анальных желёз.<h2>
+
+        <h2>3.Связь с гиенами: генетически и анатомически это ближайший родственник гиен, несмотря на совсем другой образ жизни.<h2>
+    </section>
+
+
