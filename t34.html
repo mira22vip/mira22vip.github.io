@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Т-34-85 — Коляпедия</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            font-size: 16px;
+            line-height: 1.5;
+            margin: 20px;
+            color: #202122;
+        }
+        h1 {
+            font-size: 28px;
+            margin: 0 0 10px 0;
+            color: #202122;
+        }
+        h2 {
+            font-size: 20px;
+            margin: 0 0 10px 0;
+            color: #333;
+        }
+        p {
+            font-size: 16px;
+            margin: 0 0 8px 0;
+        }
+        ul {
+            margin: 0 0 10px 0;
+            padding-left: 22px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .section-color {
+            background-color: #e6ffe6;
+            padding: 12px;
+            margin-bottom: 16px;
+        }
+        .colored-block {
+            background-color: #f0f0f0;
+            color: #333;
+            padding: 12px 14px;
+            border-bottom: 2px solid #ccc;
+            margin-bottom: 16px;
+        }
+        .site-banner {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 12px 16px;
+            margin-bottom: 20px;
+            background-color: #f8f9fa;
+            border-top: 4px solid #3366cc;
+            border-bottom: 2px solid #a2a9b1;
+        }
+        .banner-lines {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .line-thick {
+            height: 3px;
+            width: 100%;
+            background-color: #3366cc;
+        }
+        .line-thin {
+            height: 1px;
+            width: 75%;
+            background-color: #a2a9b1;
+        }
+        .banner-icon {
+            width: 48px;
+            height: 48px;
+            flex-shrink: 0;
+            object-fit: contain;
+            border-radius: 6px;
+        }
+        .banner-content {
+            flex: 1;
+            min-width: 0;
+        }
+        .banner-title {
+            font-size: clamp(18px, 4vw, 24px);
+            font-weight: bold;
+            color: #202122;
+            margin: 0 0 6px 0;
+        }
+        .banner-home-link {
+            display: flex;
+            flex-shrink: 0;
+            transition: transform 0.15s ease, opacity 0.15s ease;
+        }
+        .banner-home-link:hover {
+            transform: scale(1.06);
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-banner">
+        <a href="index.html" class="banner-home-link" title="На главную">
+            <img src="icon.png" alt="Иконка" class="banner-icon">
+        </a>
+        <div class="banner-content">
+            <div class="banner-title">Коляпедия — архив видов</div>
+            <div class="banner-lines">
+                <div class="line-thick"></div>
+                <div class="line-thin"></div>
+            </div>
+        </div>
+    </header>
+
+    <p><a href="index.html">← На главную</a></p>
+
+    <div class="section-color">
+        <section class="section">
+            <h1>Т-34-85</h1>
+            <p>Модификация советского среднего танка Т-34 с 85-мм пушкой (принят в 1944 году).</p>
+        </section>
+    </div>
+
+    <section class="colored-block">
+        <h2>Причины создания и ключевые отличия от Т-34-76</h2>
+        <p>К 1943 году лобовое бронирование немецких танков («Тигр», «Пантера», модернизированные Pz.Kpfw. IV) сделало 76-мм пушку Ф-34 малоэффективной на средних и дальних дистанциях.</p>
+        <ul>
+        <figure class="article-photo">
+            <img src="t-34.png" alt="Т-34-85">
+            <figcaption>Т-34-85 фото</figcaption>
+        </figure>
+            <li><strong>Новое орудие:</strong> длинноствольная 85-мм пушка (Д-5Т на ранних сериях, ЗИС-С-53 на основных).</li>
+            <li><strong>Трехместная башня:</strong> диаметр погона увеличен с 1420 до 1600 мм, лоб башни — до 90 мм.</li>
+            <li><strong>Разделение труда в экипаже:</strong> экипаж вырос до 5 человек, появился отдельный наводчик.</li>
+        </ul>
+    </section>
+
+    <section class="colored-block">
+        <h2>Тактико-технические характеристики (ТТХ)</h2>
+        <ul>
+            <li><strong>Классификация:</strong> Средний танк</li>
+            <li><strong>Боевая масса:</strong> 32–32,2 т</li>
+            <li><strong>Экипаж:</strong> 5 человек (командир, наводчик, заряжающий, механик-водитель, стрелок-радист)</li>
+            <li><strong>Годы производства:</strong> 1944–1950 (в СССР); до 1956 (по лицензии в Польше и Чехословакии)</li>
+            <li><strong>Всего выпущено:</strong> Более 30 500 ед. (включая ~4665 лицензионных)</li>
+            <li><strong>Основное вооружение:</strong> 85-мм нарезная пушка ЗИС-С-53 (боекомплект 56–60 снарядов)</li>
+            <li><strong>Дополнительное вооружение:</strong> 2 × 7,62-мм пулемета ДТ-29 (спаренный и курсовой)</li>
+            <li><strong>Бронирование:</strong> (лоб корпуса) 45 мм под углом 60° (эквивалент ~90 мм)</li>
+            <li><strong>Бронирование (лоб башни):</strong> 90 мм</li>
+            <li><strong>Двигатель:</strong> V-образный 12-цилиндровый дизель В-2-34, мощность 500 л. с.</li>
+            Максимальная скорость:</strong> 54–55 км/ч по шоссе; до 25 км/ч по пересеченной местности</li>
+        </ul>
+    </section>
+    <section class="colored-block">
+        <li><strong>Весной-летом 1944 года прошли испытания стабилизатора 85-мм танковой пушки в вертикальной плоскости. Этот стабилизатор разработан специальным конструкторским бюро Наркомата судостроения под руководством А. Атовмьяна по теме «Таран». Особенности его конструкции в том, что гироскоп, раскручиваемый трёхфазным асинхронным двигателем, не располагался на орудии, но управлял цепями питания помпы гидравлического привода силовой части. Для питания гироскопа установлен преобразователь постоянного тока ГКЗ-Т на основе электродвигателя постоянного тока на 24 В и генератора трёхфазной сети напряжением 60 В и частотой 275 Гц. Потребляемая мощность стабилизатора 550 Вт, время запуска — 4,5 мин. Первые испытания макетного образца состоялись в марте-апреле 1944 года в Кубинке.</li>
+        </section>
+        <section class="colored-block">
+            <li><strong>С 25 по 30 апреля 1943 г. на испытательном полигоне НИИБТ (Кубинка) зенитная 85-мм пушка 52-К пробила 100-мм лобовую броню трофейного танка «Тигр» с дистанции 1000 м. Баллистические характеристики зенитки 52-К были приняты за основу при проектировании 85-мм танковой пушки Д-5 с учётом сокращения сроков для освоения производства снарядов. Первоначально пушка Д-5, имеющая относительно большие габариты казённой части, предназначалась в варианте Д-5С для САУ СУ-85 на базе танка Т-34 и в варианте Д-5Т для тяжёлых танков КВ-85 и ИС-1. Вплоть до осени 1943 года в ГАБТУ и в НКТП возможность применения 85-мм пушки для серийного среднего танка Т-34 и перспективного опытного среднего танка Т-43 не рассматривалась.<li>
+        </section>
+</body>
+</html>
