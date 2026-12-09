@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Коляпедия — Главная</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: sans-serif;
+            background-color: #ffffff;
+            color: #202122;
+            margin: 0;
+            padding: 12px;
+            max-width: 900px;
+            margin-inline: auto;
+        }
+
+        /* Твоя стандартная шапка с иконкой-ссылкой */
+        .site-banner {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 12px 16px;
+            margin-bottom: 20px;
+            background-color: #f8f9fa;
+            border-top: 4px solid #3366cc;
+            border-bottom: 2px solid #a2a9b1;
+        }
+        .banner-home-link {
+            display: flex;
+            flex-shrink: 0;
+            transition: transform 0.15s ease, opacity 0.15s ease;
+        }
+        .banner-home-link:hover {
+            transform: scale(1.06);
+            opacity: 0.9;
+        }
+        .banner-icon {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+            border-radius: 6px;
+        }
+        .banner-content {
+            flex: 1;
+            min-width: 0;
+        }
+        .banner-title {
+            font-size: clamp(18px, 4vw, 24px);
+            font-weight: bold;
+            margin: 0 0 6px 0;
+        }
+        .banner-lines {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .line-thick {
+            height: 3px;
+            width: 100%;
+            background-color: #3366cc;
+        }
+        .line-thin {
+            height: 1px;
+            width: 75%;
+            background-color: #a2a9b1;
+        }
+
+        /* Приветственный блок */
+        .intro-box {
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            border-left: 4px solid #3366cc;
+            padding: 14px 16px;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        /* Сетка разделов / статей */
+        .section-heading {
+            font-size: 18px;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 6px;
+            margin-bottom: 14px;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 14px;
+        }
+        .card {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            padding: 14px;
+            transition: border-color 0.15s ease, background-color 0.15s ease;
+        }
+        .card:hover {
+            border-color: #3366cc;
+            background-color: #f0f4ff;
+        }
+        .card-title {
+            font-weight: bold;
+            font-size: 16px;
+            color: #3366cc;
+            margin-bottom: 6px;
+        }
+        .card-desc {
+            font-size: 14px;
+            color: #54595d;
+            line-height: 1.4;
+        }
+        .card.wip {
+            opacity: 0.65;
+            cursor: default;
+        }
+        .card.wip:hover {
+            border-color: #a2a9b1;
+            background-color: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-banner">
+        <a href="index.html" class="banner-home-link" title="На главную">
+            <img src="icon.png" alt="Иконка" class="banner-icon">
+        </a>
+        <div class="banner-content">
+            <div class="banner-title">Коляпедия — главная база</div>
+            <div class="banner-lines">
+                <div class="line-thick"></div>
+                <div class="line-thin"></div>
+            </div>
+        </div>
+    </header>
+
+    <div class="intro-box">
+        Добро пожаловать в свободный архив исследований и наблюдений. Выберите раздел или статью ниже.
+    </div>
+
+    <div class="section-heading">Разделы и статьи</div>
+
+    <div class="cards-grid">
+        <!-- Рабочая ссылка: укажи тут имя твоего первого файла со статьёй -->
+        <a href="kol.html" class="card">
+            <div class="card-title">Colius mesoeotoricus</div>
+            <div class="card-desc">Полное описание вида, повадки и документация наблюдений.</div>
+        </a>
+        <a href="zemlinoi.html" class="card">
+            <div class="card-title">Земляной волк</div>
+            <div class="card-desc">Полное описание вида, повадки и документация наблюдений.</div>
+        </a>
+        <a href="t-34.html" class="card">
+            <div class="card-title">t-34-85</div>
+            <div class="card-desc">Полная информация про танк</div>
+        </a>
+
+
+        <!-- Заготовка для следующей статьи -->
+        <div class="card wip">
+            <div class="card-title">Новый раздел (в разработке)</div>
+            <div class="card-desc">Материал готовится к публикации.</div>
+        </div>
+    </div>
+        <p>Просмотров: <img src="https://hits.sh/mira22vip.github.io/mira22vip.github.io.svg" alt="Счётчик просмотров"></p>
+        <script>
+          const img = document.getElementById('hit-img');
+          const isOwner = localStorage.getItem('ignore_my_visits') === '1';
+
+          if (!isOwner) {
+            img.src = img.dataset.src;
+          } else {
+            document.getElementById('hit-box').style.display = 'none';
+          }
+    </script>
+</body>
+</html>
